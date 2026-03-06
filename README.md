@@ -1,3 +1,5 @@
+<<<<<<< HEAD
 # Meep tutorials
+Meep tutorials collection=
+# Meep-tutorials
 Meep tutorials collection
-WTF is going
